@@ -1,0 +1,9 @@
+{
+  "vt_enabled": true,
+  "vt_key": "",
+  "max_mb": 1000,
+  "realtime": false,
+  "auto_quarantine": false,
+  "watch_dir": "C:\\Users\\kolla\\Downloads",
+  "rules_path": "C:\\Users\\kolla\\OneDrive\\Documents\\MalwareAnalysis_Project\\rules.yar"
+}

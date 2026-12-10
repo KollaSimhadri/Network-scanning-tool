@@ -1,0 +1,6 @@
+PyQt5
+yara-python
+pefile
+python-magic-bin
+requests
+watchdog
